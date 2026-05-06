@@ -7,23 +7,25 @@ draft: false
 # こんにちは
 
 中川 将（なかがわ たすく）。
-大阪のバックエンドエンジニア。
+大阪のエンジニアリングマネージャー兼バックエンドエンジニア。
 
 <img src="/img/about.jpg" height="50%" width="50%" >
 
 # 好き
 
-- Java、Kotlin、IntelliJ、Jenkins
-- 車輪が 2 つ付いてるもの
-  - バイクは Kawasaki Ninja 250SL
-  - チャリンコは SPECIALIZED TARMAC
+- Java、Kotlin、IntelliJ、Spring Boot
+- 車輪が2つ付いてるもの
+  - バイクはZX-11
+  - チャリンコはSPECIALIZED TARMAC
 - 競プロ
   - AtCoder 水色
   - （ほぼ引退）
 - 酒
-  - ビールだと一番搾りとヒューガルデンとブルックリンラガー
-  - 日本酒
+  - ビールだと一番搾りとおさるIPA
+  - 日本酒だと鍋島と花邑
 - DJ Technorch と Masayoshi Minoshima
+- 散歩とランニング
+- とりあえずやってみること
 
 # 嫌い
 
@@ -41,7 +43,8 @@ draft: false
 ### カンファレンス
 
 - [JJUG CCC 2023 Spring](https://eventregist.com/e/luIcqEmpqPI2)
-- [Kotlin Fest 2024](https://fortee.jp/kotlin-fest-2024/proposal/accepted)
+- [Kotlin Fest 2024](https://2024.kotlinfest.dev/timetable/1719039000_a/)
+- [Kotlin Fest 2025](https://2025.kotlinfest.dev/timetable/1719031800_a/)
 
 ### 勉強会
 
