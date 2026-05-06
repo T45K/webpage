@@ -4,6 +4,18 @@ date: 2021-03-25T11:07:17+09:00
 draft: false
 ---
 
+## feature flag remover
+
+開発、リリースが完了したフィーチャーフラグと、それに紐づく古い実装を消すGradleプラグイン<br>
+[こちら](https://github.com/T45K/feature-flag-remover)にて公開中
+
+発表は[こちら](https://2025.kotlinfest.dev/timetable/1719031800_a/)
+
+## mu
+
+最速で起動するMacOSネイティブエディタ<br>
+[こちら](https://github.com/T45K/mu)にて公開中
+
 ## [GitHubContributionBot](https://github.com/T45K/GHCBotForLambda)
 
 GitHub のコントリビューション（草の生え具合）について Twitter で報告してくれるボット．
@@ -13,11 +25,6 @@ GitHub のコントリビューション（草の生え具合）について Twi
 - その日までの連続コントリビューション日数（Streak）
 
 を呟いてくれる．
-
-技術的には定時に GitHub のトップページをスクレイピングしてるだけ．
-
-何か[似たようなサービス](https://contributter.potato4d.me/)が出てきて草が生えた．
-サービスとして公開しておくべきだった 🤔
 
 ## [CLIONE](https://github.com/T45K/CLIONE)
 
