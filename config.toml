@@ -33,6 +33,8 @@ disqusShortname = "yourdiscussshortname"
     customCSS = ["/css/custom.css"]
     dateFormat = "2006/01/02"
 
+    colorScheme = "auto"
+
 # Social links
 [[params.social]]
     name = "Github"
