@@ -30,7 +30,7 @@ pygmentscodefencesguesssyntax = true
     rtl = false
 
     math = true
-    customCSS = ["/css/custom.css"]
+    customCSS = ["css/custom.css"]
     dateFormat = "2006/01/02"
 
     colorScheme = "auto"
