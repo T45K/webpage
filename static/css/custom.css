@@ -1,31 +1,31 @@
-.icon-qiita {
+.icon-qiita:before {
   content: "";
   background-image: url("/icon/qiita.png");
   display: inline-block;
   width: 1em;
   height: 1em;
   background-size: contain;
-  vertical-align: auto;
+  vertical-align: middle;
 }
 
-.icon-zenn {
+.icon-zenn:before {
   content: "";
   background-image: url("/icon/zenn.png");
   display: inline-block;
   width: 1em;
   height: 1em;
   background-size: contain;
-  vertical-align: auto;
+  vertical-align: middle;
 }
 
-.icon-atcoder {
+.icon-atcoder:before {
   content: "";
   background-image: url("/icon/atcoder.png");
   display: inline-block;
   width: 1em;
   height: 1em;
   background-size: contain;
-  vertical-align: auto;
+  vertical-align: middle;
 }
 
 body {
